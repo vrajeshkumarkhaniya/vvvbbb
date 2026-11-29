@@ -15,7 +15,7 @@ export default function App() {
       <header className="navbar">
         <nav className="container navbar-inner">
           <a href="#top" className="brand" aria-label="Vrajesh Studio Home">
-            <span className="brand-mark"><Sparkles size={18} /></span>
+            <span className="brand-mark" aria-hidden="true"><Sparkles size={18} /></span>
             <span>Vrajesh Studio</span>
           </a>
           <div className="nav-actions">
@@ -34,7 +34,7 @@ export default function App() {
         <section className="hero" aria-labelledby="hero-title">
           <div className="hero-content">
             <div className="pill">
-              <Zap size={14} />
+              <Zap size={14} aria-hidden="true" />
               <span>Available for new projects</span>
             </div>
             <h1 id="hero-title">Build faster. <br /><span className="gradient-text">Ship smarter.</span></h1>
