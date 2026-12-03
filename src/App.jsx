@@ -33,7 +33,7 @@ export default function App() {
       <main className="container">
         <section className="hero" aria-labelledby="hero-title">
           <div className="hero-content">
-            <div className="pill">
+            <div className="pill" role="status">
               <Zap size={14} aria-hidden="true" />
               <span>Available for new projects</span>
             </div>
