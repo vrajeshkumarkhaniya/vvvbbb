@@ -1,4 +1,4 @@
-import React, { useEffect, useState, useMemo } from 'react';
+import React, { useEffect, useState, useMemo, useCallback } from 'react';
 import { Sparkles, Moon, Sun, Zap } from 'lucide-react';
 import QuoteEstimator from './components/QuoteEstimator';
 
@@ -8,6 +8,10 @@ export default function App() {
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
   }, [theme]);
+
+  const toggleTheme = useCallback(() => {
+    setTheme((t) => (t === 'dark' ? 'light' : 'dark'));
+  }, []);
 
   const themeIcon = useMemo(() => theme === 'dark' ? <Sun size={18} /> : <Moon size={18} />, [theme]);
 
@@ -24,7 +28,7 @@ export default function App() {
             <button 
               type="button" 
               className="icon-btn" 
-              onClick={() => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))}
+              onClick={toggleTheme}
               aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`}
             >
               {themeIcon}
