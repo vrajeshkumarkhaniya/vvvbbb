@@ -13,7 +13,7 @@ export default function App() {
     setTheme((t) => (t === 'dark' ? 'light' : 'dark'));
   }, []);
 
-  const themeIcon = useMemo(() => theme === 'dark' ? <Sun size={18} /> : <Moon size={18} />, [theme]);
+  const themeIcon = useMemo(() => theme === 'dark' ? <Sun size={18} aria-hidden="true" /> : <Moon size={18} aria-hidden="true" />, [theme]);
 
   return (
     <>
