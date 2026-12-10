@@ -22,7 +22,7 @@ export default function App() {
         <nav className="container navbar-inner" aria-label="Main Navigation">
           <a href="#top" className="brand" aria-label="Vrajesh Studio Home">
             <span className="brand-mark" aria-hidden="true"><Sparkles size={18} /></span>
-            <span>Vrajesh Studio</span>
+            <span aria-hidden="true">Vrajesh Studio</span>
           </a>
           <div className="nav-actions">
             <button 
