@@ -16,7 +16,7 @@ export default function App() {
   const themeIcon = useMemo(() => theme === 'dark' ? <Sun size={18} aria-hidden="true" /> : <Moon size={18} aria-hidden="true" />, [theme]);
 
   return (
-    <>
+    <div className="app-wrapper">
       <div className="ambient-bg" aria-hidden="true" />
       <header className="navbar">
         <nav className="container navbar-inner" aria-label="Main Navigation">
@@ -52,6 +52,6 @@ export default function App() {
           </div>
         </section>
       </main>
-    </>
+    </div>
   );
 }
