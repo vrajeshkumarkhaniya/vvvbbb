@@ -34,6 +34,7 @@
 - [x] **Frontend Performance & SEO Polish (Dec 20)**
 - [x] **Frontend Performance & SEO Polish (Dec 21)**
 - [x] **Frontend Performance & SEO Polish (Dec 22)**
+- [x] **Frontend Performance & SEO Polish (Dec 23)**
   - **Type:** Quality & Maintenance
   - **Description:** Audit React components and Vite bundle size, improve accessibility attributes, and verify production build.
   - **Acceptance Criteria:** npm run build passes with 0 errors and clean dist output.
